@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+*.pt
+*.bin
+*.safetensors
+wandb/
+mlruns/
